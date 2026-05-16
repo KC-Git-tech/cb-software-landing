@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(vercel --version)",
+      "Bash(npx vercel *)",
+      "Bash(ls /c/Users/chang.heng.kit/AppData/Local/Programs/ 2>&1)",
+      "Bash(winget install *)",
+      "Bash(cat /c/Users/chang.heng.kit/AppData/Local/Temp/claude/D--Claude-Work-Landing-Page/04989848-da87-4cd1-aeab-3ec5f47eb747/tasks/bl6ww520r.output)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")",
+      "Bash(gh auth *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
